@@ -8,9 +8,9 @@ A relational database design for a movie ticketing platform modelled on BookMySh
 
 | Table | Description |
 |-------|-------------|
-| Cinema | Cinema halls (e.g. PVR Nexus) |
+| Cinema | Cinema halls |
 | Auditorium | Screens inside a cinema |
-| Movie | Film titles |
+| Movie | Movie Titles |
 | Show | A movie playing at a specific date, time, and audi |
 | User | Registered customers |
 | Booking | Ticket bookings made by users |
